@@ -1,0 +1,26 @@
+.footer {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+.text-muted {
+  color: #a3a3a3;
+  line-height: 1.6;
+}
+.contact-list, .footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-links li {
+  margin-bottom: 0.75rem;
+}
+.footer-links a {
+  color: #a3a3a3;
+  transition: color var(--transition-fast);
+}
+.footer-links a:hover {
+  color: var(--color-primary);
+}
+@media (max-width: 991px) {
+  .footer .grid-cols-3 { grid-template-columns: 1fr; gap: 2rem; }
+}
